@@ -1,0 +1,1 @@
+Proyecto que consiste en estimar el salario en base al rendimiento de un deportista. Dejo en enlace de google collab para ver el proyecto entero https://drive.google.com/file/d/17Myr7lhOnolmk7pnhotUBlu_Rqrs_ZzV/view?usp=sharing
